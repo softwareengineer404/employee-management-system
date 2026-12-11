@@ -8,7 +8,7 @@ const App = () => {
       <Toaster />
       <Routes>
         <Route path="/login" element={ <LoginLanding/> }/>
-        <Route element={<Layout />}/>
+        <Route element={<Layout />}>
           <Route path="/dashboard" element={<Dashboard />}/>
           <Route path="/employees" element={<Employees />}/>
           <Route path="/attendance" element={<Attendance />}/>
@@ -16,13 +16,11 @@ const App = () => {
           <Route path="/payslips" element={<Payslips />}/>
           <Route path="/settings" element={<Settings />}/>
         </Route>
-        <Route path="/print/payslips/:id" element={ <PrintPayslips/
-        > }/>
+        <Route path="/print/payslips/:id" element={ <PrintPayslips/> }/>
         <Route path="*" element={<Navigate to="/dashboard" replace/>}
         />
       </Routes>
     </>
   )
 }
-
 export default App
