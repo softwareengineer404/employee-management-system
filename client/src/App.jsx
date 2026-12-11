@@ -7,7 +7,10 @@ const App = () => {
     <>
       <Toaster />
       <Routes>
-        <Route path="/login" element={LoginLanding}/>
+        <Route path="/login" element={ <LoginLanding/> }/>
+        <Route element={<Layout />}/>
+          <Route path="/dashboard" element={<Dashboard />}/>
+        </Route>
       </Routes>
     </>
   )
