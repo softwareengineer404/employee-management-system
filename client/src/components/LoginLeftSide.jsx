@@ -8,7 +8,8 @@ const LoginLeftSide = () => {
         h-72 bg-indigo-500/20 rounded-full blur-3xl"></ div>
            
            
-        <div>
+        <div className="relative z-10 flex flex-col items-start
+        justify-center p-12 lg:p-20 w-full h-full">
             <h1 className="text-4xl lg:text-5xl font-medium
             text-white mb-6 leading-tight tracking-tight">Employee <br /> Management System</h1>
             <p>Streamline your workforec operations,
