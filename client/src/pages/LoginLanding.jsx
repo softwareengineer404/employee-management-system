@@ -1,4 +1,4 @@
-import { ShieldIcon } from "lucide-react"
+import { ShieldIcon , UserIcon } from "lucide-react"
 import LoginLeftSide from "../components/LoginLeftSide"
 const LoginLanding = () => {
   const portalOptions = [
@@ -7,6 +7,12 @@ const LoginLanding = () => {
       title: "Admin Portal",
       description: "Manage employees, departements, payroll,   and system configurations.",
       icon: ShieldIcon
+    },
+    {
+      to: "/login/employee",
+      title: "Employee Portal",
+      description: "View your profile, track attendance,request timeoff, and acces payslips."
+      icon: UserIcon
     }
   ]
   return (
