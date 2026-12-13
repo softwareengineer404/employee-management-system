@@ -9,6 +9,11 @@ const LoginLanding = () => {
       min-h-screen">
       <div className="w-full max-w-md animate-fade-in relative z-10">
         {/* Header */}
+        <div className="mb-10 text-center md:text-left">
+          <h2 className="text-3xl font-medium text-slate-900
+          tracking-tight mb-3">wellcome Back</h2>
+          <p className="text-slate-500">select your portal to securely access the system.</p>
+        </div>
         {/* portals list */}
         {/* Foooter */}
       </div>
