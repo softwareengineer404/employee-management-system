@@ -1,6 +1,14 @@
-
+import { ShieldIcon } from "lucide-react"
 import LoginLeftSide from "../components/LoginLeftSide"
 const LoginLanding = () => {
+  const portalOptions = [
+    {
+      to: "/login/admin",
+      title: "Admin Portal",
+      description: "Manage employees, departements, payroll,   and system configurations.",
+      icon: ShieldIcon
+    }
+  ]
   return (
     <div className="min-h-screen flex flex-col md:flex-row">
       <LoginLeftSide />
