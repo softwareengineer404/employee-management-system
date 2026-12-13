@@ -36,7 +36,7 @@ const LoginLanding = () => {
             border-slate-200 rounded-lg p-5 sm:p-6
             transitional-all duration-300
             hover:border-indigo-400 hover:bg-indigo-50">
-            <div>
+            <div className="relative z-10 flex items-center justify-between gap-4 sm:gap-5">
               <h3 className="text-lg text-slate-800
               group-hover:text-indigo-600 mb-1
               transition-colors">{portal.title}</h3>
