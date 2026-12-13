@@ -11,7 +11,7 @@ const LoginLanding = () => {
     {
       to: "/login/employee",
       title: "Employee Portal",
-      description: "View your profile, track attendance,request timeoff, and acces payslips."
+      description: "View your profile, track attendance,request timeoff, and acces payslips.",
       icon: UserIcon
     }
   ]
@@ -29,6 +29,17 @@ const LoginLanding = () => {
           <p className="text-slate-500">select your portal to securely access the system.</p>
         </div>
         {/* portals list */}
+        <div className="space-y-4">
+          {portalOptions.map((portal)=>(
+            <Link key={portal.to} to={portal.to}
+            className="group block bg-slite-50 border
+            border-slate-200 rounded-lg p-5 sm:p-6
+            transitional-all duration-300
+            hover:border-indigo-400 hover:bg-indigo-50">
+            
+            </Link>
+          ))}
+        </div>
         {/* Foooter */}
       </div>
 
