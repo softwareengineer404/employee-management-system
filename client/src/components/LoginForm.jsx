@@ -6,8 +6,9 @@ const LoginForm = () => {
   return (
     <div className="min-h-screen flex flex-col md:flex-row">
         <LoginLeftSide />
-        <div className="w-full max-w-md ">
-            <Link>
+        <div className="w-full max-w-md animate-fade-in">
+            <Link to="/Login" className="inline-flex items-center
+            gap-2 text-slate-400 hover:text-slate-700 text-sm mb-10 transition-colors">
                 <ArrowLeftIcon size={16}/> Back to portal
             </Link>
         </div>
