@@ -41,6 +41,14 @@ const LoginForm = ((role, title, subtitle)) => {
                     => setEmail(e.target.value)} required placeholder='john@example.com'/>
                     
                 </div>
+                <div>
+                    <label className='block text-sm font-medium
+                    text-slate-700 mb-2'>Password</label>
+                    <input type={showPassword ? 'text' :
+                    'password'} onChange={(e)=> setPassword(e.target.value)} required className='pr-11' placeholder='.......'/>
+                   
+                    
+                </div>
             </form>
         </div>
         </div>
