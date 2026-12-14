@@ -8,7 +8,8 @@ const LoginForm = ((role, title, subtitle)) => {
     const [showPassword, setShowPassword] = useState(false)
     const [error, setError] = useState("")
     const [loading, setLoading] = useState(false)
-    
+    const handleSubmit = async (e) => {
+        e.preventDefault();
   return (
     <div className="min-h-screen flex flex-col md:flex-row">
         <LoginLeftSide />
@@ -23,6 +24,15 @@ const LoginForm = ((role, title, subtitle)) => {
                 <h1 className="text-2xl sm:text-3xl font-medium text-zinc-800">{title}</h1>
                 <p className="text-slate-500 text-sm sm:text-base mt-2">{subtitle}</p>
             </div>
+            {error && (
+                <div className='mb-6 p-4 bg-rose-50 border
+                border-rose-200 text-rose-700 text-sm rounded-xl
+                flex items-start gap-3'>
+                    <div className='w-1.5 h-1.5 rounded-full
+                    bg-rose-500 mt-1.5 shrink-0'/>
+                    {error}
+                </div>
+            )}
         </div>
         </div>
     </div>
