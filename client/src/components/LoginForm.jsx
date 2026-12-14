@@ -33,6 +33,15 @@ const LoginForm = ((role, title, subtitle)) => {
                     {error}
                 </div>
             )}
+            <form className='space-y-5' onSubmit={handleSubmit}>
+                <div>
+                    <label className='block text-sm font-medium
+                    text-slate-700 mb-2'>Email address</label>
+                    <input type="email" value={email} onChange={(e)
+                    => setEmail(e.target.value)} required placeholder='john@example.com'/>
+                    
+                </div>
+            </form>
         </div>
         </div>
     </div>
