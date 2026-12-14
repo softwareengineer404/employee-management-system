@@ -3,6 +3,12 @@ import LoginLeftSIDE from './LoginLeftSide'
 import { Link } from 'react-router-dom'
 import { ArrowLeftIcon } from "lucide-react"
 const LoginForm = ((role, title, subtitle)) => {
+    const [email, setEmail] = useState("")
+    const [password, setPassword] = useState("")
+    const [showPassword, setShowPassword] = useState(false)
+    const [error, setError] = useState("")
+    const [loading, setLoading] = useState(false)
+    
   return (
     <div className="min-h-screen flex flex-col md:flex-row">
         <LoginLeftSide />
