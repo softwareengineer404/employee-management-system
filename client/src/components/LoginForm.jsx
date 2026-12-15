@@ -1,7 +1,7 @@
 import React from 'react'
 import LoginLeftSIDE from './LoginLeftSide'
 import { Link } from 'react-router-dom'
-import { ArrowLeftIcon } from "lucide-react"
+import { ArrowLeftIcon, Loader2Icon } from "lucide-react"
 const LoginForm = ((role, title, subtitle)) => {
     const [email, setEmail] = useState("")
     const [password, setPassword] = useState("")
@@ -65,6 +65,9 @@ const LoginForm = ((role, title, subtitle)) => {
                 hover:to-indigo-600 disabled:opacity-50 transition-all duration-200 shadow-lg
                 shadow-indigo-500/25 active:scale-[0.98] flex
                 items-center justify-center'>
+                    {loading && <Loader2Icon
+                    className="animate-spin h-4 w-4 mr-2"/>}
+                    Sign in
                 </button>
             </form>
         </div>
