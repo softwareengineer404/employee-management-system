@@ -10,6 +10,10 @@ const Sidebar = () => {
         dummyProfileData.lastName
         )
     },[])
+    // close mobile sidebar on route change
+    useEffect(()=>{
+        setMobileOpen(false)
+    },[pathname])
   return (
     <div>Sidebar</div>
   )
