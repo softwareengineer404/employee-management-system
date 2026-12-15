@@ -56,6 +56,16 @@ const LoginForm = ((role, title, subtitle)) => {
                         </button>
                     </div>
                 </div>
+                <button 
+                type='submit'
+                disabled={loading}
+                className='w-full py-3 bg-linear-to-r
+                from-indigo-600 to-indigo-500 text-white rounded-md
+                text-sm font-semibold hover:from-indigo-700
+                hover:to-indigo-600 disabled:opacity-50 transition-all duration-200 shadow-lg
+                shadow-indigo-500/25 active:scale-[0.98] flex
+                items-center justify-center'>
+                </button>
             </form>
         </div>
         </div>
