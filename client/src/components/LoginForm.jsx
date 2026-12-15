@@ -44,8 +44,12 @@ const LoginForm = ((role, title, subtitle)) => {
                 <div>
                     <label className='block text-sm font-medium
                     text-slate-700 mb-2'>Password</label>
+                    <div className='relative'></div>
                     <input type={showPassword ? 'text' :
                     'password'} onChange={(e)=> setPassword(e.target.value)} required className='pr-11' placeholder='.......'/>
+                    <button type='button'>
+                        {showPassword ? <EyeOffIcon />}
+                    </button>
                    
                     
                 </div>
