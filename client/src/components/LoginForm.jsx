@@ -49,7 +49,8 @@ const LoginForm = ((role, title, subtitle)) => {
                         'password'} onChange={(e)=> setPassword(e.target.value)} required className='pr-11' placeholder='.......'/>
                         <button type='button' className="absolute 
                         right-2 top-1/2 -translate-y-1/2
-                        text-slate-400 hover:text-slate-600 transition-colors">
+                        text-slate-400 hover:text-slate-600 transition-colors" onClick={()=>
+                        setShowPassword(!showPassword)}>
                             {showPassword ? <EyeOffIcon size={18}/>
                             : <EyeIcon size={18}/>}
                         </button>
