@@ -23,6 +23,8 @@ const Sidebar = () => {
         shadow-lg border  border-white/10'>
             <MenuIcon size={20}/>
         </button>
+        {/* mobile overlay */}
+        {mobileOpen}
     </>
 
     
