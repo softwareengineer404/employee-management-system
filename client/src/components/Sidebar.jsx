@@ -18,8 +18,23 @@ const Sidebar = () => {
     const sidebarContent = (
         <>
             {/* brand header */}
-            <div>
-
+            <div className='px-5 pt-6 pb-5 border-b border-white/6'>
+                <div className='flex items-center justify-between'>
+                    <div className='flex items-center gap-3'>
+                        <UserIcon className='text-white size-7'/>
+                        <div>
+                            <p className='font-semibold text-[13px] text-white
+                            tracking-wide'>Employee MS</p>
+                            <p className='text-[11px] text-slate-500
+                            font-medium'>management system</p>
+                    </div>
+                    </div>
+                    {/* close button on mobile */}
+                    <button onClick={()=>setMobileOpen(false)}>
+                    className='lg:hidden text-slate-400 hover:text-white p-1'   
+                        <XIcon size={20}/>
+                    </button>
+                </div>
             </div>
         </>
     )
