@@ -15,6 +15,7 @@ const Sidebar = () => {
     useEffect(()=>{
         setMobileOpen(false)
     },[pathname])
+    const role = " " || "EMPLOYEE";
     const sidebarContent = (
         <>
             {/* brand header */}
@@ -48,6 +49,13 @@ const Sidebar = () => {
                             font-semibold'>
                                 {userName.charAt(0).toUpperCase()}
                             </span>
+                        </div>
+                        <div className='min-w-0'>
+                            <p className='text-[13px] font-medium
+                            text-slate-200 truncate'>{userName}</p>
+                            <p className='text-[11px] text-slate-500
+                            truncate'>{role === "ADMIN" ? "Administrator" :
+                            "Employee"}</p>
                         </div>
                     </div>
                 </div>
