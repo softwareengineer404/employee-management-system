@@ -36,6 +36,23 @@ const Sidebar = () => {
                     </button>
                 </div>
             </div>
+            {/* User profile card */}
+            {userName && (
+                <div className='mx-3 mt-4 mb-1 p-3 rounded-lg bg-white/3
+                border border-white/4'>
+                    <div className='flex items-center gap-3'>
+                        <div>
+                            <span className='text-slate-400 text-xs
+                            font-semibold'>
+                                {userName.charAt(0).toUpperCase()}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            )}
+            {/* section label */}
+            {/* navigation list */}
+            {/* Logout */}
         </>
     )
 
