@@ -15,6 +15,11 @@ const Sidebar = () => {
     useEffect(()=>{
         setMobileOpen(false)
     },[pathname])
+    const sidebarContent = (
+        <>
+        </>
+    )
+
   return (
     <>
         {/* mobile hamburger menu */}
@@ -26,6 +31,10 @@ const Sidebar = () => {
         {/* mobile overlay */}
         {mobileOpen && <div className='lg:hidden fixed inset-0 bg-black/60
         backdrop-blur-sm z-40' onClick={()=>setMobileOpen(false)}/>}
+        {/* Sidebar - desktop */}
+        <aside>
+            {sidebarContent}
+        </aside>
     </>
 
     
