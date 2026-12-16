@@ -24,7 +24,8 @@ const Sidebar = () => {
             <MenuIcon size={20}/>
         </button>
         {/* mobile overlay */}
-        {mobileOpen}
+        {mobileOpen && <div className='lg:hidden fixed inset-0 bg-black/60
+        backdrop-blur-sm z-40' onClick={()=>setMobileOpen(false)}/>}
     </>
 
     
