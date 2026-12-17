@@ -1,7 +1,18 @@
-import React from 'react'
-import {useLocation} from 'react-router-dom'
+import React, { useState, useEffect } from 'react'
+import {useLocation, Link } from 'react-router-dom'
 import { dummyProfileData } from '../assets/assets'
-import {MenuIcon} from 'lucide-react'
+import {
+    MenuIcon,
+    LayoutGridIcon,
+    UserIcon,
+    CalendarIcon,
+    FileTextIcon,
+    DollarSignIcon,
+    SettingsIcon,
+    ChevronRightIcon,
+    XIcon,
+    LogOutIcon
+} from 'lucide-react';
 const Sidebar = () => {
     const { pathname } = useLocation()
     const [userName, setUserName] = useState("")
