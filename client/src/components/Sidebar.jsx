@@ -18,7 +18,8 @@ const Sidebar = () => {
     const role = " " || "EMPLOYEE";
     const navItems = [
         {name: "Dashboard", href: "/dashboard", icon: LayoutGridIcon},
-        {name: "Employees", href: "/employees", icon: UserIcon},
+        role === "ADMIN"
+        {name: "Employees", href: "/employees", icon: UserIcon}:
         {name: "Attendance", href: "/attendance", icon: CalendarIcon},
         {name: "Leave", href: "/leave", icon: FileTextIcon},
         {name: "PaySlips", href: "/payslips", icon: DollarSignIcon},
