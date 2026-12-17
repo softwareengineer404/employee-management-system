@@ -76,7 +76,7 @@ const Sidebar = () => {
                 [0.12em] text-slate-500'>Navigation</p>
             </div>
             {/* navigation list */}
-            <div>
+            <div className='flex-1 px-3 space-y-0.5 overflow-y-auto'>
                 {navItems.map((item)=>{
                     const isActive = pathname.startsWith(item.href)
                     return (
