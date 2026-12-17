@@ -76,6 +76,18 @@ const Sidebar = () => {
                 [0.12em] text-slate-500'>Navigation</p>
             </div>
             {/* navigation list */}
+            <div>
+                {navItems.map((item)=>{
+                    const isActive = pathname.startsWith(item.href)
+                    return (
+                        <Link>
+                            {isActive && <div className='absolute left-0
+                            top-1/2 -translate-y-1/2 w-[3px] h-5
+                            rounded-r-full bg-indigo-500'/>}
+                        </Link>
+                    )
+                })}
+            </div>
             {/* Logout */}
         </>
     )
