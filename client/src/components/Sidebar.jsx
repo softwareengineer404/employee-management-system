@@ -87,6 +87,9 @@ const Sidebar = () => {
                             <item.icon className={`w-[17px] h-[17px]
                             shrink-0 ${isActive ? "text-indigo-300" :
                             "text-slate-400 group-hover:text-slate-300"}`}/>
+                            <span className="flex-1">{item.name}</span>
+                            {isActive && <ChevronRightIcon className="w-3
+                            h-3.5 text-indigo-500/50"/>}
                             
                         </Link>
                     )
