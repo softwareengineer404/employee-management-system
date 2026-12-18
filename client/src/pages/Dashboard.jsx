@@ -10,7 +10,8 @@ const Dashboard = () => {
       setloading(false)
     },1000)
   },[])
-  
+  if (loading) return <p>Loading</p>
+  if(!data) return <p className="text-center text-slate-500 py-12">Failed to load dashboard</p>
   return (
     <div>Dashboard</div>
   )
