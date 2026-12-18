@@ -1,5 +1,5 @@
 import React from 'react'
-import { CalendarIcon } from 'lucide-react';
+import { CalendarIcon, FileTextIcon } from 'lucide-react';
 const EmployeeDashboard = ({data}) => {
     const emp = data.employee;
     const cards = [
@@ -16,7 +16,7 @@ const EmployeeDashboard = ({data}) => {
             subtitle: "Awaiting approval",
         }
     ]
-    ]
+    
   return (
     <div>EmployeeDashboard</div>
   )
