@@ -6,8 +6,11 @@ const Dashboard = () => {
   const [loading, setloading] = useState(true)
   useEffect(()=>{
     setData(dummyEmployeeDashboardData)
-    setTimeout(()=>{})
+    setTimeout(()=>{
+      setloading(false)
+    },1000)
   },[])
+  
   return (
     <div>Dashboard</div>
   )
