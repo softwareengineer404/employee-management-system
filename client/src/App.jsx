@@ -1,7 +1,8 @@
 import { Toaster } from "react-hot-toast"
-import { Route, Routes } from "react-router-dom"
+import { Route, Routes, Navigate } from "react-router-dom"
 import LoginLanding from "./pages/LoginLanding"
 import Layout from "./pages/Layout";
+import LoginForm from "./components/LoginForm;"
 const App = () => {
   return (
     <>

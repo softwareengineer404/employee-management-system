@@ -1,4 +1,5 @@
 import Sidebar from "../components/Sidebar"
+import { Outlet } from "react-router-dom"
 const Layout = () => {
   return (
     <div className="flex h-screen bg-linear-to-br from-slate-50
