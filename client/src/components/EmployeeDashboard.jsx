@@ -8,7 +8,14 @@ const EmployeeDashboard = ({data}) => {
             value: data.currentMonthAttendance,
             title: "Days Present",
             subtitle: "This month",
+        },
+        {
+            icon: FileTextIcon,
+            value: data.pendingLeaves,
+            title: "Pending Leaves",
+            subtitle: "Awaiting approval",
         }
+    ]
     ]
   return (
     <div>EmployeeDashboard</div>
