@@ -12,9 +12,12 @@ const Dashboard = () => {
   },[])
   if (loading) return <p>Loading</p>
   if(!data) return <p className="text-center text-slate-500 py-12">Failed to load dashboard</p>
-  return (
-    <div>Dashboard</div>
-  )
+  if(data.role === "ADMIN"){
+    return <div>admin dashboard</div>
+  }else{
+    return <div>employee dashboard</div>
+  }
+  
 }
 
 export default Dashboard
