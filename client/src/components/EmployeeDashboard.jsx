@@ -1,5 +1,5 @@
 import React from 'react'
-import { CalendarIcon, FileTextIcon } from 'lucide-react';
+import { CalendarIcon, DollarSignIcon, FileTextIcon } from 'lucide-react';
 const EmployeeDashboard = ({data}) => {
     const emp = data.employee;
     const cards = [
@@ -15,6 +15,14 @@ const EmployeeDashboard = ({data}) => {
             title: "Pending Leaves",
             subtitle: "Awaiting approval",
         }
+        {
+            icon: DollarSignIcon,
+            value: data.latestPayslip ? `$${data.latestPayslip.netSalary?.
+            toLocaleString()}` : "N/A",
+            
+            title: "Latest Payslip",
+            subtitle: "Most recent payout",
+        },
     ]
     
   return (
