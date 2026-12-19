@@ -1,5 +1,5 @@
 import React from 'react'
-import { CalendarIcon, Building2Icon, UserIcon } from 'lucide-react'
+import { FileTextIcon, CalendarIcon, Building2Icon, UserIcon } from 'lucide-react'
 const AdminDashboard = () => {
     const stats = [
         {
@@ -19,6 +19,12 @@ const AdminDashboard = () => {
             value: data.todayAttendance,
             label: "Todays Attendance",
             desription: "Checked in today",
+        },
+        {
+            icon: FileTextIcon,
+            value: data.pendingLeaves,
+            label: "Pending Leaves",
+            desription: "Awaiting approval",
         },
     ]
   return (
