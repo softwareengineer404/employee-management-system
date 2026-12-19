@@ -1,5 +1,5 @@
 import React from 'react'
-import { UserIcon } from 'lucide-react'
+import { Building2Icon, UserIcon } from 'lucide-react'
 const AdminDashboard = () => {
     const stats = [
         {
@@ -7,6 +7,12 @@ const AdminDashboard = () => {
             value: data.totalEmployees,
             label: "Toatl Employees",
             desription: "Active workforce",
+        },
+        {
+            icon: Building2Icon,
+            value: data.totalDepartments,
+            label: "Departments",
+            desription: "organization units",
         },
     ]
   return (
