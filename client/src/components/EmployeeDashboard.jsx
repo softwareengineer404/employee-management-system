@@ -26,7 +26,14 @@ const EmployeeDashboard = ({data}) => {
     ]
     
   return (
-    <div>EmployeeDashboard</div>
+    <div className="animate-fade-in">
+        <div className="page-header">
+            <h1 className='page-title'>Welcome, {emp?.firstName}!</h1>
+            <p className="page-subtitle">
+                {emp?.position} - {emp?.department || "No Department"}
+            </p>
+        </div>
+    </div>
   )
 }
 
