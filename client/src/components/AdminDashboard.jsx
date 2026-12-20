@@ -32,12 +32,12 @@ const AdminDashboard = () => {
         <div className="page-header">
             <h1 className='page-title'>Dashboard</h1>
             <p className="page-subtitle">
-                {emp?.position} - {emp?.department || "No Department"}
+                Welcome back, Admin - here's your overview 
             </p>
         </div>
-        <div className='grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5 mb-8'>
-            {cards.map((card,index)=>(
-                <div key={index} className='card card-hover p-5 sm:p-6
+        <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mb-8'>
+            {stats.map((s)=>(
+                <div key={s.label} className='card card-hover p-5 sm:p-6
                 relative overflow-hidden group flex items-center
                 justify-between'>
                     <div>
@@ -45,11 +45,11 @@ const AdminDashboard = () => {
                         rounded-r-full bg-slate-500/70
                         group-hover:bg-indigo-500/70"/>
                         <p className='text-2xl font-bold text-slate-900
-                        mt-1'>{card.title}</p>
+                        mt-1'>{s.label}</p>
                         <p className='text-2xl font-bold text-slate-900
-                        mt-1'>{card.value}</p>
+                        mt-1'>{s.value}</p>
                     </div>
-                    <card.icon className='size-10 p-2.5 rounded-lg
+                    <s.icon className='size-10 p-2.5 rounded-lg
                     bg-slate-100 text-slate-600 group-hover:bg-indigo-50
                     group-hover:text-indigo-600 transition-colors
                     duration-200'/>
