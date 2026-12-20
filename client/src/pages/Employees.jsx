@@ -19,6 +19,10 @@ const Employees = () => {
       {/* ---headr---*/}
       <div className="flex flex-col sm:flex-row justify-row justify-between
       items-start sm:items-center gap-4 mb-8">
+          <div>
+            <h1 className="page-title">Employees</h1>
+            <p className="page-subtitle">Manage your team members</p>
+          </div>
       </div>
         { /*----searc bar ----*/}
         { /* ----employee cards ---*/}
