@@ -17,10 +17,11 @@ const Employees = () => {
   return (
     <div className="animate-fade-in">
       {/* ---headr---*/}
-      <div>
+      <div className="flex flex-col sm:flex-row justify-row justify-between
+      items-start sm:items-center gap-4 mb-8">
+      </div>
         { /*----searc bar ----*/}
         { /* ----employee cards ---*/}
-      </div>
     </div>
   )
 }
