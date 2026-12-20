@@ -15,7 +15,13 @@ const Employees = () => {
     fetchEmployees();
   },[])
   return (
-    <div>Employees</div>
+    <div className="animate-fade-in">
+      {/* ---headr---*/}
+      <div>
+        { /*----searc bar ----*/}
+        { /* ----employee cards ---*/}
+      </div>
+    </div>
   )
 }
 
