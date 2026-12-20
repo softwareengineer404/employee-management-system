@@ -1,4 +1,4 @@
-import { useCallback, useState } from "react"
+import { useCallback, useState, useEffect } from "react"
 import { dummyEmployeeData } from "../assets/assets"
 
 const Employees = () => {
@@ -11,6 +11,9 @@ const Employees = () => {
       setLoading(false)
     },1000)
   }, [])
+  useEffect(()=>{
+    fetchEmployees();
+  },[])
   return (
     <div>Employees</div>
   )
