@@ -60,7 +60,14 @@ const Employees = () => {
             border-t-transparent rounded-full"/>
           </div>
         ) : (
-          <div></div>
+          <div>
+            {filtered.length === 0 ? (
+              <p className="col-span-full text-center py-16 text-slate-400
+              bg-white rounded-2xl border border-dashed border-slate-200">No employees found</p>
+            ) : (
+              filtered.map((emp)=> (<p key={emp.id}>{emp.firstName}</p>))
+            )}
+          </div>
         )}
     </div>
   )
