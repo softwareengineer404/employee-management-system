@@ -8,7 +8,9 @@ const Employees = () => {
   const [selectDept, setSelectDept] = useState("")
   const fetchEmployees = useCallback(async ()=> {
     setLoading(true)
-    setEmployees(dummyEmployeeData)
+    setEmployees(dummyEmployeeData.filter((emp)=> (selectedDept ? emp.
+    department == selectedDept : emp)))
+    
     setTimeout(()=>{
       setLoading(false)
     },1000)
@@ -16,6 +18,9 @@ const Employees = () => {
   useEffect(()=>{
     fetchEmployees();
   },[])
+  const filtered = employees.filter((emp)=> `${emp.firstName} ${emp.
+  lastName} ${emp.position}`.toLowerCase().includes(search.toLowerCase()))
+  
   return (
     <div className="animate-fade-in">
       {/* ---headr---*/}
