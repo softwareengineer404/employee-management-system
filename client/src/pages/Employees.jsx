@@ -1,6 +1,6 @@
 import { useCallback, useState, useEffect } from "react"
-import { dummyEmployeeData } from "../assets/assets"
-import { Plus } from "lucide-react"
+import { dummyEmployeeData, DEPARTMENTS } from "../assets/assets"
+import { Plus, Search } from "lucide-react"
 const Employees = () => {
   const [employees, setEmployees] = useState([])
   const [loading, setLoading] = useState(true)
@@ -39,7 +39,14 @@ const Employees = () => {
               pl-10!" onChange={()=>setSearch(e.target.value)} value=
               {search}/>
             </div>
-            <select></select>
+            <select value={selectedDept} onChange={(e)=>setSelectedDept(e.
+            target.value)} className="max-w-40">
+            
+              <option value="">All Departments</option>
+              {DEPARTMENTS.map((deptName)=>(
+                <option key={deptName} value={deptName}>{deptName}</option>
+              ))}
+            </select>
         </div>
         { /* ----employee cards ---*/}
     </div>
