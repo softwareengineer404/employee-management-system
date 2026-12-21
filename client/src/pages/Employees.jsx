@@ -54,6 +54,14 @@ const Employees = () => {
             </select>
         </div>
         { /* ----employee cards ---*/}
+        {loading ? (
+          <div className="flex justify-center p-12">
+            <div className="animate-spin h-8 w-8 border-2 boarder-indigo-600
+            border-t-transparent rounded-full"/>
+          </div>
+        ) : (
+          <div></div>
+        )}
     </div>
   )
 }
