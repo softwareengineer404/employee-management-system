@@ -4,6 +4,8 @@ import { Plus } from "lucide-react"
 const Employees = () => {
   const [employees, setEmployees] = useState([])
   const [loading, setLoading] = useState(true)
+  const [search, setSearch] = useState("");
+  const [selectDept, setSelectDept] = useState("")
   const fetchEmployees = useCallback(async ()=> {
     setLoading(true)
     setEmployees(dummyEmployeeData)
