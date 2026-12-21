@@ -1,6 +1,6 @@
 import { useCallback, useState, useEffect } from "react"
 import { dummyEmployeeData } from "../assets/assets"
-
+import { Plus } from "lucide-react"
 const Employees = () => {
   const [employees, setEmployees] = useState([])
   const [loading, setLoading] = useState(true)
@@ -23,6 +23,10 @@ const Employees = () => {
             <h1 className="page-title">Employees</h1>
             <p className="page-subtitle">Manage your team members</p>
           </div>
+          <button className="btn-primary flex items-center gap-2
+          w-full sm:w-auto justify-center">
+            <Plus size={16}/> Add Employee
+          </button>
       </div>
         { /*----searc bar ----*/}
         { /* ----employee cards ---*/}
