@@ -17,6 +17,13 @@ const EmployeeCard = ({employee, onDelete, onEdit}) => {
                 </div>
             </div>
         </div>
+        <div className='absolute top-3 left-3 flex gap-2'>
+            <span className='bg-white/90 backdrop-blur-sm px-2.5 py-1
+            text-xs font font-semibold text-slate-600 rounded-lg shadow-sm'>
+            {employee.department || "Remote"}</span>
+            {employee.isDeleted && <span className='bg-read-500/60
+            font-medium text-white px-2.5 py-1 text-xs rounded'>DELETED</span>}
+        </div>
         <div className='p-5'>
             <h3>{employee.firstName} {employee.lastName}</h3>
             <p className='text-xs text-slate-500'>{employee.position}</p>
