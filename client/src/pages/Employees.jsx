@@ -73,6 +73,16 @@ const Employees = () => {
             )}
           </div>
         )}
+        {/* create Employee modal */}
+        {showCreateModal && (
+          <div className="fixed bg-black/40 backdrop-blur-sm inset-0 z-50
+          flex items-start justify-center p-4 overFlow-y-auto" onClick={()=>
+          setShowCreateModal(false)}>
+          
+            <div></div>
+          </div>
+        )}
+        {/* Edit Employee Modal */}
     </div>
   )
 }
