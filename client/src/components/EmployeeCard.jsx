@@ -3,7 +3,8 @@ import React from 'react'
 const EmployeeCard = ({employee, onDelete, onEdit}) => {
   return (
     <div className='group relative card card-hover overflow-hidden'>
-        <div>
+        <div className='relative aspect-4/3 w-full overflow-hidden
+        bg-linear-to-br from-slate-100 to-slate-50'>
             
             <div className='w-full h-full flex items-center justify-center'>
                 {/* circle icons */}
