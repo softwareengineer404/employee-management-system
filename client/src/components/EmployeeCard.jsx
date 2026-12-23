@@ -24,6 +24,16 @@ const EmployeeCard = ({employee, onDelete, onEdit}) => {
             {employee.isDeleted && <span className='bg-read-500/60
             font-medium text-white px-2.5 py-1 text-xs rounded'>DELETED</span>}
         </div>
+        {!employee.isDeleted && (
+            <div className='absolute inset-0 bg-linear-to-t from-indigo-700/
+            20 via-transparent to-transparent opacity-0
+            group-hover:opacity-100 transition-opacity flex items-end
+            justify-center pb-6 gap-3'>
+                <button>
+                    <PencilIcon className="w-4 h-4"/>
+                </button>
+            </div>
+        )}
         <div className='p-5'>
             <h3>{employee.firstName} {employee.lastName}</h3>
             <p className='text-xs text-slate-500'>{employee.position}</p>
