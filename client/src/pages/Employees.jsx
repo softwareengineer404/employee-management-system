@@ -79,7 +79,15 @@ const Employees = () => {
           flex items-start justify-center p-4 overFlow-y-auto" onClick={()=>
           setShowCreateModal(false)}>
           
-            <div></div>
+            <div className="fixed inset-0"/>
+            <div className="relative bg-white rounded-2xl shadow-2xl w-full
+            max-w-3xl my-8 animate-fade-in" onClick={(e)=> e.stopPropagation
+            ()}>
+            
+              <div className="flex items-center justify-between p-6 pb-0">
+                <div></div>
+              </div>
+            </div>
           </div>
         )}
         {/* Edit Employee Modal */}
