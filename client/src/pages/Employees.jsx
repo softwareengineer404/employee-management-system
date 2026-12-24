@@ -96,7 +96,11 @@ const Employees = () => {
                 </button>
               </div>
               <div className="p-6">
-                form
+                <EmployeeForm 
+                onSuccess={()=>{
+                  setShowCreateModal(false);
+                  fetchEmployees();
+                }} onCancel={()=> setShowCreateModal(false)}/>
               </div>
             </div>
           </div>
