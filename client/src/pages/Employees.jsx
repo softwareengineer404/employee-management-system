@@ -123,7 +123,11 @@ const Employees = () => {
                 
               </div>
               <div className="p-6">
-                form
+                <EmployeeForm initialData={editEmployee}
+                onSuccess={()=>{
+                  setEditEmployee(null);
+                  fetchEmployees();
+                }} onCancel={()=> setEditEmployee(null)}/>
               </div>
             </div>
           </div>
