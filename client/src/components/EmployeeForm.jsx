@@ -19,6 +19,8 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
             text-slate-700">
                 <div>
                     <label className="block mb-2">First Name</label>
+                    <input name="firstName" required defaultValue=
+                    {initialData?.firstName}/>
                 </div>
             </div>
         </div>
