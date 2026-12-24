@@ -9,7 +9,13 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
         e.preventDefault()
     }
   return (
-    <div>EmployeeForm</div>
+     <form onSubmit={handleSubmit} className="space-y-6 max-w-3xl
+     animate-fade-in">
+        {/* Personal Information */}
+        <div className="card p-5 sm:p-6">
+            <h3>Personal Information</h3>
+        </div>
+     </form>
   )
 }
 
