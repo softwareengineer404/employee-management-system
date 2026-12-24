@@ -122,6 +122,9 @@ const Employees = () => {
                  
                 
               </div>
+              <div className="p-6">
+                form
+              </div>
             </div>
           </div>
         )}
