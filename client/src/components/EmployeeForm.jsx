@@ -27,6 +27,11 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
                     <input name="lastName" required defaultValue=
                     {initialData?.lastName}/>
                 </div>
+                <div>
+                    <label className="block mb-2">Phone Number</label>
+                    <input name="phone" required defaultValue=
+                    {initialData?.phone}/>
+                </div>
             </div>
         </div>
      </form>
