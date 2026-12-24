@@ -13,7 +13,14 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
      animate-fade-in">
         {/* Personal Information */}
         <div className="card p-5 sm:p-6">
-            <h3>Personal Information</h3>
+            <h3 className="font-medium mb-6 pb-4 border-b
+            border-slate-100">Personal Information</h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 text-sm
+            text-slate-700">
+                <div>
+                    <label className="block mb-2">First Name</label>
+                </div>
+            </div>
         </div>
      </form>
   )
