@@ -95,8 +95,10 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
                     <div>
                     <label className="block mb-2">Status</label>
                     <select name="employmentStatus" min="0" step="0.
-                    01" required defaultValue=
+                    01" defaultValue=
                     {initialData?.employmentStatus }>
+                        <option value="ACTIVE">Active</option>
+                        <opition value="INACTIVE">Inactive</opition>
                     </select>
                 </div>
                 )}
