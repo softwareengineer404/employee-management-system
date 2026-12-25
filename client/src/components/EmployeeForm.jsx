@@ -68,7 +68,17 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
                     </select>
                     
                 </div>
-
+                <div>
+                    <label className="block mb-2">Position</label>
+                    <input name="position" required defaultValue=
+                    {initialData?.position}/>
+                </div>
+                <div>
+                    <label className="block mb-2">Basic Salary</label>
+                    <input type="number" name="basicSalary" required 
+                    min="0" step="0.01"defaultValue=
+                    {initialData?.basicSalary || 0} />
+                </div>
             </div>
         </div>
         {/* Account Setup */ }
