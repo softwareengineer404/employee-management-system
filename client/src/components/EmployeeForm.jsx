@@ -115,31 +115,22 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
                     <input type="email" name="email" required defaultValue=
                     {initialData?.email}/>
                 </div>
+               {!isEditMode && (
                 <div>
-                    <label className="block mb-2">Last Name</label>
-                    <input name="lastName" required defaultValue=
-                    {initialData?.lastName}/>
+                    <label className="block mb-2">Temporary Password</label>
+                    <input type="password" name="password" required />
+                   
                 </div>
-                <div>
-                    <label className="block mb-2">Phone Number</label>
-                    <input name="phone" required defaultValue=
-                    {initialData?.phone}/>
-                </div>
-                 <div>
-                    <label className="block mb-2">Join Date</label>
-                    <input type="date" name="joinDate" required defaultValue=
-                    {initialData?.joinDate ? new Date
-                    (initialData.joinDate).toISOString().split("T")[0] :
-                    ""}/>
+               )}
+               {isEditMode && (
+                    <div>
+                        <label className="block mb-2">Change Password
+                        (Optional)</label>
+                        <input type="password" name="password" 
+                        placeholder="Leave blank to keep current" />
                     
-                </div>
-                <div className="sm:col-span-2">
-                    <label className="block mb-2">Bio (Optional)</label>
-                    <textarea name="bio" defaultValue=
-                    {initialData?.bio}
-                    rows={3} className="resize-none" placeholder="Brief
-                    description..."/>
-                </div>
+                    </div>
+                )}
             </div>
         </div>
         {/* buttons */ }
