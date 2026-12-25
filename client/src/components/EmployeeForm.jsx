@@ -91,6 +91,15 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
                     01" required defaultValue=
                     {initialData?.deductions || 0 }/>
                 </div>
+                {isEditMode && (
+                    <div>
+                    <label className="block mb-2">Status</label>
+                    <select name="employmentStatus" min="0" step="0.
+                    01" required defaultValue=
+                    {initialData?.employmentStatus }>
+                    </select>
+                </div>
+                )}
             </div>
         </div>
         {/* Account Setup */ }
