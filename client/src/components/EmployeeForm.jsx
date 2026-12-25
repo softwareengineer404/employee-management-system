@@ -55,6 +55,19 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
             border-b border-slate-100">Employment Details</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 text-sm
             text-slate-700">
+                <div>
+                    <label label className="block mb-2">Department</label>
+                    <select name="department" defaultValue={initialData?.
+                    department || ""}>
+                        <option value="">Select Department</option>
+                        {DEPARTMENTS.map((deptName)=>(
+                            <option key={deptName} value={deptName}>
+                                {deptName}
+                            </option>
+                        ))}
+                    </select>
+                    
+                </div>
 
             </div>
         </div>
