@@ -85,6 +85,12 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
                     01" required defaultValue=
                     {initialData?.allowances || 0 }/>
                 </div>
+                <div>
+                    <label className="block mb-2">Deductions</label>
+                    <input type="number" name="deductions" min="0" step="0.
+                    01" required defaultValue=
+                    {initialData?.deductions || 0 }/>
+                </div>
             </div>
         </div>
         {/* Account Setup */ }
