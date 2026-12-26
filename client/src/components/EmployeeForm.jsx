@@ -131,6 +131,16 @@ const EmployeeForm = ({initialData, onSuccess, onCancel}) => {
                     
                     </div>
                 )}
+                 <div>
+                        <label className="block mb-2">System Role</label>
+                        <select name="role" defaultValue={initialData?.
+                        user?.role || "Employee"}>
+                            <option value="EMPLOYEE">Employee</option>
+                            <option value="ADMIN">Admin</option>
+                        </select>
+                        
+                    
+                    </div>
             </div>
         </div>
         {/* buttons */ }
