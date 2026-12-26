@@ -31,7 +31,9 @@ const Attendance = () => {
           </p>
         </div>
       ):(
-        <div></div>
+        <div className="mb-8">
+          check in button
+        </div>
       )}
     </div>
   )
