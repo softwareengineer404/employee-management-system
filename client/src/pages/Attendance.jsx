@@ -1,4 +1,4 @@
-import { useCallback, useState } from "react"
+import { useCallback, useEffect, useState } from "react"
 import { dummyAttendanceData } from "../assets/assets"
 const Attendance = () => {
   const [history, setHistory] = useState([])
@@ -10,7 +10,9 @@ const Attendance = () => {
       setLoading(false)
     },1000)
   },[])
-
+  useEffect(()=>{
+    fetchData()
+  },[fetchData]);
   return (
     <div>Attendance</div>
   )
