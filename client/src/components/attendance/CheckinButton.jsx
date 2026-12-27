@@ -18,8 +18,14 @@ const CheckinButton = ({todayRecord, onAction}) => {
             </div>
         )
     }
+    const isChekedIn = !!todayRecord?.isCheckedIn;
   return (
-    <div>CheckinButton</div>
+    <div className='absolute bottom-4 right-4 flex flex-col z-1'>
+        <button>
+            {Loading ? <Loader2Icon className="size-7 animate-spin"/> : isCheckedIn ?
+            <LogOutIcon className="size-7"/> : <LogInIcon className="size-7"/>}
+        </button>
+    </div>
   )
 }
 
