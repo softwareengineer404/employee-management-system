@@ -21,7 +21,9 @@ const CheckinButton = ({todayRecord, onAction}) => {
     const isChekedIn = !!todayRecord?.isCheckedIn;
   return (
     <div className='absolute bottom-4 right-4 flex flex-col z-1'>
-        <button>
+        <button className={`w-full max-w-xs flex justify-between items-center gap-8
+            p-4 rounded-xl bg-linear-to-br text-white ${isCheckedIn ? "from-slte-700   to-slate-900" : "from-indigo-600 to-indigo-700"}`}>
+
             {Loading ? <Loader2Icon className="size-7 animate-spin"/> : isCheckedIn ?
             <LogOutIcon className="size-7"/> : <LogInIcon className="size-7"/>}
             <div>
