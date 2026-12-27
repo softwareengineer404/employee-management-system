@@ -32,7 +32,7 @@ const Attendance = () => {
         </div>
       ):(
         <div className="mb-8">
-          check in button
+          <CheckInButton todayRecord={todayRecord} onAction={fetchData}/>
         </div>
       )}
     </div>
