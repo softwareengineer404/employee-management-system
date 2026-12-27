@@ -16,6 +16,11 @@ const AttendanceStats = ({history}) => {
             gap-4 relative overflow-hidden group'>
                 <div className="absolute left-0 top-0 bottom-m-0 w-1 rounded-r-full
                 bg-slate-500/70 group-hover:bg-indigo-500/70"/>
+                <div className='p-3 bg-slate-100 rounded-lg group-hover:bg-indigo-50
+                transition-colors duration-200'>
+                    <s.icon className="w-5 h-5 text-slate-600
+                    group-hover:text-indigo-600 transition-colors duration-200"/>
+                </div>
             </div>
         ))}
     </div>
