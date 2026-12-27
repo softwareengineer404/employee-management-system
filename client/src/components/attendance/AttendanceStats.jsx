@@ -21,6 +21,10 @@ const AttendanceStats = ({history}) => {
                     <s.icon className="w-5 h-5 text-slate-600
                     group-hover:text-indigo-600 transition-colors duration-200"/>
                 </div>
+                <div>
+                    <p className="text-sm text-slate-500">{s.label}</p>
+                    <p className="text-2xl font-medium text-slate-900 tracking-tight">{s.value}</p>
+                </div>
             </div>
         ))}
     </div>
