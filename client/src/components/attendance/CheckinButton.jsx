@@ -1,5 +1,5 @@
 import React, { useState} from 'react'
-
+import { Loader2Icon, LogOutIcon, LogInIcon } from 'lucide-react'
 const CheckinButton = ({todayRecord, onAction}) => {
     const [loading, setLoading] = useState(false)
     const handleAttendance = async () => {
