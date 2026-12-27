@@ -35,6 +35,8 @@ const Attendance = () => {
           <CheckInButton todayRecord={todayRecord} onAction={fetchData}/>
         </div>
       )}
+      <AttendanceStats history={history}/>
+      <AttendanceHistory history={history}/>
     </div>
   )
 }
