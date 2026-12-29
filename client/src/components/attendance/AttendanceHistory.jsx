@@ -34,17 +34,17 @@ const AttendanceHistory = ({history}) => {
                                 <tr key={record._id || record.id}>
                                     <td className='px-6 py-4 font-medium
                                     text-slate-900'>
-                                        {format(new Date(record.date), "mmm dd, yyy")}
+                                        {format(new Date(record.date), "MMM dd, yyy")}
                                     </td>
 
                                     <td className='px-6 py-4 text-slate-600'>
                                         {record.checkIn ? format(new Date(record.checkIn), "hh:mm a") : "-"}
-                                        {format(new Date(record.date), "mmm dd, yyy")}
+                                       
                                     </td>
 
                                     <td className='px-6 py-4 text-slate-600'>
                                         {record.checkOut ? format(new Date(record.checkOut), "hh:mm a") : "-"}
-                                        {format(new Date(record.date), "mmm dd, yyy")}
+                                       
                                     </td>
 
                                     <td className='px-6 py-4 text-slate-600 font-medium'>
@@ -55,6 +55,14 @@ const AttendanceHistory = ({history}) => {
                                         {dayType.label !== "-" ? <span className=
                                         {`badge ${dayType.className}`}>{dayType.label}</span> : "-"}
                                     </td>
+                                    <td className='px-6 py-4 text-slate-600 font-medium'>
+                                        <span className={`badge ${record.status ===
+                                        "PRESENT" ? "badge-success" : record.status
+                                        === "LATE" ? "badge-warning" : "badge-danger"}}`}></span>
+                                        
+                                            {record.status}
+                                    </td>
+                                    
                                 </tr>
                             )
                         })
