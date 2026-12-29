@@ -1,6 +1,6 @@
 import React from 'react'
 
-const AttendanceHistory = () => {
+const AttendanceHistory = ({history}) => {
   return (
     <div className='card overflow-hidden'>
         <div className="px-6 py-4 border-slate-100">
@@ -31,7 +31,8 @@ const AttendanceHistory = () => {
                             const dayType = getDayTypeDisplay(record)
                             return (
                                 <tr key={record._id || record.id}>
-                                    <td>
+                                    <td className='px-6 py-4 font-medium
+                                    text-slate-900'>
                                         {record.date}
                                     </td>
                                 </tr>
