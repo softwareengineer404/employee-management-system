@@ -1,5 +1,6 @@
 import React from 'react'
-
+import { getDayTypeDisplay } from '../..assets/assets'
+import {format} from 'date-fans'
 const AttendanceHistory = ({history}) => {
   return (
     <div className='card overflow-hidden'>
