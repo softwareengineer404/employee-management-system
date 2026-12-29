@@ -34,7 +34,12 @@ const AttendanceHistory = ({history}) => {
                                 <tr key={record._id || record.id}>
                                     <td className='px-6 py-4 font-medium
                                     text-slate-900'>
-                                        {record.date}
+                                        {format(new Date(record.date), "mmm dd, yyy")}
+                                    </td>
+
+                                    <td className='px-6 py-4 text-slate-600'>
+                                        {record.checkIn ? format(new Date(record.checkIn), "hh:mm a") : "-"}
+                                        {format(new Date(record.date), "mmm dd, yyy")}
                                     </td>
                                 </tr>
                             )
