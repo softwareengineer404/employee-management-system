@@ -19,6 +19,26 @@ const AttendanceHistory = () => {
                         
                     </tr>
                 </thead>
+                <tbody>
+                    {history.length === 0 ? (
+                        <tr>
+                            <td>
+                                no records found
+                            </td>
+                        </tr>
+                    ) : (
+                        history.map((record)=>{
+                            const dayType = getDayTypeDisplay(record)
+                            return (
+                                <tr key={record._id || record.id}>
+                                    <td>
+                                        {record.date}
+                                    </td>
+                                </tr>
+                            )
+                        })
+                    )}
+                </tbody>
             </table>
         </div>
     </div>
