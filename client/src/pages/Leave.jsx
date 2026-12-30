@@ -2,6 +2,7 @@ import { useState } from "react"
 import { dummyLeaveData } from "../assets/assets"
 import Loading from "../components/Loading"
 import {
+  PlusIcon,
   ThermometerIcon,
   UmbrellaIcon,
   PalmtreeIcon
