@@ -1,6 +1,11 @@
 import { useState } from "react"
 import { dummyLeaveData } from "../assets/assets"
 import Loading from "../components/Loading"
+import {
+  ThermometerIcon,
+  UmbrellaIcon,
+  PalmtreeIcon
+} from "lucide-react"
 const Leave = () => {
   const [leaves, setLeaves] = useState([])
   const [loading, setLoading] = useState(true)
@@ -25,6 +30,11 @@ const Leave = () => {
   const casualCount = approvedLeaves.filter((leave) => leave.type === "CASUAL").length;
 
   const annualCount = approvedLeaves.filter((leave) => leave.type === "ANNUAL").length;
+  const leaveState = [
+    {label: "Sick Leave", value: sickCount, icon: ThermometerIcon},
+    {label: "Casual Leave", value: casualCount, icon: UmbrellaIcon},
+    {label: "Annual Leave", value: annualCount, icon: PalmtreeIcon}
+  ]
   return (
     <div>Leave</div>
   )
