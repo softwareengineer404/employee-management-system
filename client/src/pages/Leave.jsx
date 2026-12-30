@@ -18,6 +18,13 @@ const Leave = () => {
     fetchLeaves()
   },[fetchLeaves])
   if(loading) return <Loading />
+  const approvedLeaves = leaves.filter((leave) => leave.status === "APPROVED");
+
+  const sickCount = approvedLeaves.filter((leave) => leave.type === "SICK").length;
+
+  const casualCount = approvedLeaves.filter((leave) => leave.type === "CASUAL").length;
+
+  const annualCount = approvedLeaves.filter((leave) => leave.type === "ANNUAL").length;
   return (
     <div>Leave</div>
   )
