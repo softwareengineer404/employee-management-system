@@ -43,6 +43,12 @@ const Leave = () => {
           <h1>Leave Management</h1>
           <p>{isAdmin ? "Manage leave applications" : "your leave history and requets"}</p>
         </div>
+        {!isAdmin && !isDeleted && (
+          <button onClick={()=> setShadow(true)} className="btn-primary
+          flex items-center gap-2 w-full sm:w-auto justify-center">
+            <PlusIcon className="w-4 h-4" /> Apply for Leave
+          </button>
+        )}
       </div>
     </div>
   )
