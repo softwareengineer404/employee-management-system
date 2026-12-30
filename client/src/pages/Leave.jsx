@@ -36,7 +36,15 @@ const Leave = () => {
     {label: "Annual Leave", value: annualCount, icon: PalmtreeIcon}
   ]
   return (
-    <div>Leave</div>
+    <div className="animate-fade-in">
+      <div className="flex flex-col sm:flex-row justify-between items-start
+      sm:items-center gap-4 mb-8">
+        <div>
+          <h1>Leave Management</h1>
+          <p>{isAdmin ? "Manage leave applications" : "your leave history and requets"}</p>
+        </div>
+      </div>
+    </div>
   )
 }
 
