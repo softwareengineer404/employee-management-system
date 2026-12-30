@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { dummyLeaveData } from "../assets/assets"
+import Loading from "../components/Loading"
 const Leave = () => {
   const [leaves, setLeaves] = useState([])
   const [loading, setLoading] = useState(true)
@@ -13,6 +14,10 @@ const Leave = () => {
 
     }, 1000);
   },[])
+  useEffect(()=>{
+    fetchLeaves()
+  },[fetchLeaves])
+  if(loading) return <Loading />
   return (
     <div>Leave</div>
   )
