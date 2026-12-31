@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-
+import { Check, Loader2, X } from "lucide-react";
 const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
     const [processing, setProcessing] = useState(null)
     const handleStatusUpdate = async (id, status) =>{
@@ -77,7 +77,7 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                                             {leave.status === "PENDING" && (
                                                 <div className='flex justify-center gap-2'>
                                                     <button>
-                                                        processing === (leave._id ||
+                                                        {processing === (leave._id ||
                                                         leave.id) ? <Loader2  className="w-4 h-4 animate-spin"/> : <Check
                                                         className="w-4 h-4"/>}
                                                     
@@ -89,7 +89,7 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                                                         className="w-4 h-4"/>}
                                                     
                                                     
-                                                    </button
+                                                    </button>
                                                 </div>
                                             )}
                                         </td>
