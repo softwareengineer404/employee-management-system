@@ -83,6 +83,13 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                                                     
                                                     
                                                     </button>
+                                                    <button>
+                                                        processing === (leave._id ||
+                                                        leave.id) ? <Loader2  className="w-4 h-4 animate-spin"/> : <X
+                                                        className="w-4 h-4"/>}
+                                                    
+                                                    
+                                                    </button
                                                 </div>
                                             )}
                                         </td>
