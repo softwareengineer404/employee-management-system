@@ -39,13 +39,13 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                                             </td>
                                         )}
     
-                                        <td className='px-6 py-4 text-slate-600'>
-                                            {record.checkIn ? format(new Date(record.checkIn), "hh:mm a") : "-"}
-                                           
+                                        <td>
+                                           <span className='badge
+                                           bg-slate-100 text-slate-600'>{leave.type}</span>
                                         </td>
     
-                                        <td className='px-6 py-4 text-slate-600'>
-                                            {record.checkOut ? format(new Date(record.checkOut), "hh:mm a") : "-"}
+                                        <td className='text-xs text-slate-500'>
+                                            {FormData(new Date(leave.startDate), "MMM dd")} - {Format(new Date(leave.endDate), "MMM, dd, yyy")}
                                            
                                         </td>
     
