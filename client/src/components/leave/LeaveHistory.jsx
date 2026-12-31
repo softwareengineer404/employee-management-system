@@ -1,6 +1,10 @@
-import React from 'react'
+import React, { useState } from 'react'
 
-const LeaveHistory = () => {
+const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
+    const [processing, setProcessing] = useState(null)
+    const handleStatusUpdate = async (id, status) =>{
+        setProcessing(id)
+    }
   return (
      <div className='card overflow-hidden'>
             <div className="px-6 py-4 border-slate-100">
