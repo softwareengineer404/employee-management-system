@@ -21,21 +21,23 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                         </tr>
                     </thead>
                     <tbody>
-                        {history.length === 0 ? (
+                        {leaves.length === 0 ? (
                             <tr>
-                                <td>
-                                    no records found
+                                <td colSpan={isAdmin ? 6 : 4}
+                                className="text-center py-12 text-slate-400">
+                                    no leave application found
                                 </td>
                             </tr>
                         ) : (
-                            history.map((record)=>{
-                                const dayType = getDayTypeDisplay(record)
+                            leaves.map((leave)=>{
                                 return (
-                                    <tr key={record._id || record.id}>
-                                        <td className='px-6 py-4 font-medium
-                                        text-slate-900'>
-                                            {format(new Date(record.date), "MMM dd, yyy")}
-                                        </td>
+                                    <tr key={leave._id || leave.id}>
+                                        {isAdmin && (
+                                            <td className='text-slate-900'>
+                                            {leave.employee?.firstName}
+                                            {leave.employee?.lastName}
+                                            </td>
+                                        )}
     
                                         <td className='px-6 py-4 text-slate-600'>
                                             {record.checkIn ? format(new Date(record.checkIn), "hh:mm a") : "-"}
