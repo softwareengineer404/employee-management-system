@@ -72,6 +72,21 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                                             
                                                 {record.status}
                                         </td>
+                                    {isAdmin && (
+                                        <td>
+                                            {leave.status === "PENDING" && (
+                                                <div className='flex justify-center gap-2'>
+                                                    <button>
+                                                        processing === (leave._id ||
+                                                        leave.id) ? <Loader2  className="w-4 h-4 animate-spin"/> : <Check
+                                                        className="w-4 h-4"/>}
+                                                    
+                                                    
+                                                    </button>
+                                                </div>
+                                            )}
+                                        </td>
+                                    )}
                                         
                                     </tr>
                                 )
