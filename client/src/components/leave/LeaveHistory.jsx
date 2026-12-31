@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { Check, Loader2, X } from "lucide-react";
+import {format} from 'date-fins'
 const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
     const [processing, setProcessing] = useState(null)
     const handleStatusUpdate = async (id, status) =>{
@@ -117,10 +118,9 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                     </tbody>
                 </table>
             </div>
-            <LeaveHistory leaves={leaves} isAdmin={isAdmin} onUpdate=
-            {fetchLeaves}/>
+          
         </div>
   )
 }
 
-export default Leave
+export default LeaveHistory
