@@ -76,7 +76,11 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                                         <td>
                                             {leave.status === "PENDING" && (
                                                 <div className='flex justify-center gap-2'>
-                                                    <button 
+                                                    <button
+                                                    disabled={!!processing} 
+                                                    onClick={()=> handleStatusUpdate
+                                                    (leave._id || leave.id, "APPROVED")
+                                                    }
                                                     className='p-1.5 rounded-md
                                                     bg-emerald-50 text-emerald-600
                                                     hover:bg-emerald-100
@@ -88,6 +92,9 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                                                     
                                                     </button>
                                                     <button
+                                                     onClick={()=> handleStatusUpdate
+                                                    (leave._id || leave.id, "REJECTED")
+                                                    }
                                                     className='p-1.5 rounded-md
                                                     bg-rose-50 text-rose-600
                                                     hover:bg-rose-100
@@ -110,8 +117,10 @@ const LeaveHistory = ({leaves, isAdmin, onUpdate}) => {
                     </tbody>
                 </table>
             </div>
+            <LeaveHistory leaves={leaves} isAdmin={isAdmin} onUpdate=
+            {fetchLeaves}/>
         </div>
   )
 }
 
-export default LeaveHistory
+export default Leave
