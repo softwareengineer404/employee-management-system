@@ -42,8 +42,8 @@ const Leave = () => {
       <div className="flex flex-col sm:flex-row justify-between items-start
       sm:items-center gap-4 mb-8">
         <div>
-          <h1>Leave Management</h1>
-          <p>{isAdmin ? "Manage leave applications" : "your leave history and requets"}</p>
+          <h1 className="page-title">Leave Management</h1>
+          <p className="page-layout">{isAdmin ? "Manage leave applications" : "your leave history and requets"}</p>
         </div>
         {!isAdmin && !isDeleted && (
           <button onClick={()=> setShadow(true)} className="btn-primary
