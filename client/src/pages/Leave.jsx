@@ -43,7 +43,7 @@ const Leave = () => {
       sm:items-center gap-4 mb-8">
         <div>
           <h1 className="page-title">Leave Management</h1>
-          <p className="page-layout">{isAdmin ? "Manage leave applications" : "your leave history and requets"}</p>
+          <p className="page-subtitle">{isAdmin ? "Manage leave applications" : "your leave history and requets"}</p>
         </div>
         {!isAdmin && !isDeleted && (
           <button onClick={()=> setShadow(true)} className="btn-primary
