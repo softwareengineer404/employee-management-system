@@ -80,6 +80,9 @@ const Leave = () => {
       )}
         <LeaveHistory leaves={leaves} isAdmin={isAdmin} onUpdate=
         {fetchLeaves}/>
+        <ApplyLeaveModal open={showModal} onClose={()=> setShowModal
+        (false)} onSuccess={fetchLeaves}/>
+        
     </div>
   )
 }
