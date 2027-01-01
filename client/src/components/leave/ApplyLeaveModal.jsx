@@ -5,6 +5,9 @@ const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
     const tomorrow = new Date(today)
     tomorrow.setDate(today.getDate() + 1);
     const minDate = tomorrow.toISOString().split('T'[0]);
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+    }
 }
     return (
         <div>ApplyLeaveModal</div>
