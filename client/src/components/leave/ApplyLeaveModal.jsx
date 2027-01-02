@@ -1,5 +1,5 @@
 import React, { useState }from 'react'
-import { FileText, X } from "lucide-react";
+import { FileText, X, CalendarDays } from "lucide-react";
 const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
     const [loading, setLoading] = useState(false);
     const today = new Date();
@@ -46,6 +46,11 @@ const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
                         </select>
                     </div>
                     {/*---duration---*/}
+                    <label className='flex items-center gap-2 text-sm
+                    font-medium text-slate-700 mb-2'>
+                        <CalendarDays className="w-4 h-4 text-slate-400"/>
+                        Duration
+                    </label>
                     {/*---reason---*/}
                     {/*---buttons---*/}
                 </form>
