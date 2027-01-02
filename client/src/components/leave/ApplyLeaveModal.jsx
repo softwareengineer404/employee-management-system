@@ -1,5 +1,5 @@
 import React, { useState }from 'react'
-import { FileText, X, CalendarDays } from "lucide-react";
+import { FileText, X, CalendarDays, Loader2, Send  } from "lucide-react";
 const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
     const [loading, setLoading] = useState(false);
     const today = new Date();
@@ -78,6 +78,30 @@ const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
                         why you need this leave..."/>
                     </div>
                     {/*---buttons---*/}
+                    <div className="flex gap-3 pt-2">
+                        <button
+                            onClick={onClose}
+                            type="button"
+                            className="btn-secondary flex-1"
+                        >
+                            Cancel
+                        </button>
+
+                        <button
+                            onClick={onClose}
+                            disabled={loading}
+                            type="submit"
+                            className="btn-primary flex-1 flex items-center justify-center gap-2"
+                        >
+                            {loading ? (
+                                <Loader2 className="w-4 h-4 animate-spin" />
+                            ) : (
+                                <Send className="w-4 h-4" />
+                            )}
+
+                            {loading ? "Submitting..." : "Submit"}
+                        </button>
+                    </div>
                 </form>
 
             </div>
