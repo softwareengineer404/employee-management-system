@@ -51,6 +51,15 @@ const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
                         <CalendarDays className="w-4 h-4 text-slate-400"/>
                         Duration
                     </label>
+                    <div className='grid grid-cols-2 gap-4'>
+                        <div>
+                            <span className="block text-xs text-slate-400
+                            mb-1">From</span>
+                            <input type="date" names="startDate" required
+                            min={minDate} />
+                        </div>
+                        <div></div>
+                    </div>
                     {/*---reason---*/}
                     {/*---buttons---*/}
                 </form>
