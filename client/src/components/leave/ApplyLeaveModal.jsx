@@ -58,7 +58,13 @@ const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
                             <input type="date" names="startDate" required
                             min={minDate} />
                         </div>
-                        <div></div>
+                        <div>
+                            <span className="block text-xs text-slate-400
+                            mb-1">To</span>
+                            <input type="date" names="endDate" required
+                            min={minDate} />
+                        </div>
+                        
                     </div>
                     {/*---reason---*/}
                     {/*---buttons---*/}
