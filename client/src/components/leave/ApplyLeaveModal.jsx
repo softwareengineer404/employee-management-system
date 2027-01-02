@@ -1,4 +1,5 @@
 import React, { useState }from 'react'
+import { FileText, X } from "lucide-react";
 const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
     const [loading, setLoading] = useState(false);
     const today = new Date();
@@ -36,7 +37,13 @@ const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
                         <label className='flex items-center gap-2 text-sm
                         font-medium text-slate-700 mb-2'>
                             <FileText className="w-4 h-4 text-slate-400"/>
+                            Leave Type
                         </label>
+                        <select name="type" required>
+                            <option value="SICK">Sick Leave</option>
+                            <option value="CASUAL">Casual Leave</option>
+                            <option value="ANNUAL">Annual Leave</option>
+                        </select>
                     </div>
                     {/*---duration---*/}
                     {/*---reason---*/}
