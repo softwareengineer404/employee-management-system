@@ -16,10 +16,11 @@ const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
             <div className='relative bg-white rounded-2xl shadow-2xl w-full
             max-w-lg animate-fade-in' onClick={(e)=>e.stopPropagation()}>
                 {/*----Header----*/}
-                <div>
+                <div className='flex items-center justify-between p-6 pb-0'>
                     <div>
-                        <h2></h2>
-                        <p></p>
+                        <h2 className='text-lg font-semibold
+                        text-slate-800'>Apply for Leave</h2>
+                        <p className='text-sm text-slate-400 mt-0.5'>Submit your leave request foe approval</p>
                        
                     </div>
                     <button onClick={onClose} className='p-2 rounded-lg
