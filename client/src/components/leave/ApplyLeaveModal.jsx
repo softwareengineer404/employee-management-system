@@ -15,6 +15,19 @@ const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
         bg-black/40 backdrop-blur-sm' onClick={onClose}>
             <div className='relative bg-white rounded-2xl shadow-2xl w-full
             max-w-lg animate-fade-in' onClick={(e)=>e.stopPropagation()}>
+                {/*----Header----*/}
+                <div>
+                    <div>
+                        <h2></h2>
+                        <p></p>
+                       
+                    </div>
+                    <button onClick={onClose} className='p-2 rounded-lg
+                    hover:bg-slate-100 transition-colors text-slate-400
+                    hover:text-slate-600'>
+                        <X className="w-5 h-5" />
+                    </button>
+                </div>
 
             </div>
         </div>
