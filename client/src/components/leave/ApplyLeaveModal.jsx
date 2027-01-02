@@ -29,6 +29,13 @@ const ApplyLeaveModal = ({open, onClose, onSuccess}) => {
                         <X className="w-5 h-5" />
                     </button>
                 </div>
+                {/*----Form---*/}
+                <form onSubmit={handleSubmit} className='p-6 space-y-5'>
+                    {/*---leave type---*/}
+                    {/*---duration---*/}
+                    {/*---reason---*/}
+                    {/*---buttons---*/}
+                </form>
 
             </div>
         </div>
